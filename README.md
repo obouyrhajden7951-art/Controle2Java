@@ -1,11 +1,3 @@
 # Controle2Java
 
- git init
- git remote add origin https://github.com/obouyrhajden7951-art/multithreading.g
-it
-git pull origin main --allow-unrelated-histories
-
-git add .
-git commit -m "Ajout des exercices threads"
-git branch -M main
- git push -u origin main
+<img width="1131" height="248" alt="image" src="https://github.com/user-attachments/assets/85633248-c3aa-4ec7-8247-af342f4900f9" />
